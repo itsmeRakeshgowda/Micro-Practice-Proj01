@@ -63,13 +63,13 @@ vi index.html
   </style>
 </head>
 <body>
-  <h1>🌟 Motivational Quotes 🌟</h1>
+  <h1>��� Motivational Quotes ���</h1>
 
   <div class="quote-box" id="quoteBox">
     <div class="quote" id="quoteText">“Believe in yourself and all that you are.”</div>
     <div class="author" id="quoteAuthor">— Unknown</div>
   </div>
-
+  
   <button onclick="newQuote()">✨ New Quote</button>
 
   <script>
